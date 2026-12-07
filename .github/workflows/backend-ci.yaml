@@ -26,6 +26,8 @@ jobs:
           cache-dependency-path: starter/backend/Pipfile.lock
 
       - name: Install Pipenv and dependencies
+        env:
+          CFLAGS: "-std=gnu17 -Wno-incompatible-pointer-types"
         run: |
           pip install pipenv
           pipenv install --dev
@@ -51,6 +53,8 @@ jobs:
           cache-dependency-path: starter/backend/Pipfile.lock
 
       - name: Install Pipenv and dependencies
+        env:
+          CFLAGS: "-std=gnu17 -Wno-incompatible-pointer-types"
         run: |
           pip install pipenv
           pipenv install --dev
