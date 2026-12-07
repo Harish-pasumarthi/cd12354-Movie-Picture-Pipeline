@@ -410,3 +410,11 @@ kustomize build | kubectl apply -f -
 ## License
 
 [License](LICENSE.md)
+
+
+
+
+## Live Deployment URLs & Verification
+
+- **Backend API (`/movies`):** http://a135c803c4fcf457dba2e492d0857cb2-2065426990.us-east-1.elb.amazonaws.com/movies (Verified `200 OK` JSON response with movies list)
+- **Frontend Application:** http://aedec7cec84714053937d45ea9c99c07-1660803561.us-east-1.elb.amazonaws.com (Verified `200 OK` React app rendering movies list from backend)
